@@ -1,7 +1,5 @@
 # GapMind AI
 
-Two prediction markets, one price question, answered by an AI agent that shows its work.
-
 [Try GapMind AI live](https://kalshi-polymarket-monitor.pages.dev)
 
 ## Short summary
