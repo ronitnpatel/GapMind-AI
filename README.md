@@ -66,7 +66,7 @@ Before the model sees anything, code works out extra facts about the row:
 - Liquidity (how much trading there is): thin, moderate, or deep
 - Market type: a live game ending in the next 48 hours, or a future months away, such as the NBA 2027 champion
 
-The first sentence must state both prices, for example "Kalshi prices the Saints at 85.5 percent vs Polymarket at 82.5 percent, a +3.0 point gap." The next sentence must pick the 1 or 2 most relevant facts from the list above. The model is Llama 3.1 8B Instruct Fast, run on Cloudflare Workers AI, with temperature 0.4 and a 250 token limit. 
+The first sentence must state both prices, for example "Kalshi prices the Saints at 85.5 percent vs Polymarket at 82.5 percent, a +3.0 point gap." The next sentence must pick the 1 or 2 most relevant facts from the list above. The model is Llama 3.1 8B Instruct Fast, run on Cloudflare Workers AI, with temperature 0.4 and a 250 token limit.
 
 A real example, from the Saints vs Bengals row: Kalshi 85.5 percent, Polymarket 82.5 percent, gap +3.0 points, volume ratio 25 times, liquidity deep, gap widening, Kalshi moved up 2.0 points in the last hour while Polymarket did not move. A good answer says the prices first, then that Kalshi is driving the gap wider, then that Kalshi volume is about 25 times Polymarket volume.
 
@@ -80,8 +80,7 @@ A real example, from the Saints vs Bengals row: Kalshi 85.5 percent, Polymarket 
 | Tool selection | 17/20 |
 | Abstention | 9/10 |
 | Ask the Market Agent | 8/8 |
-| Average latency, mock mode | 0.08 ms per case 
-
+| Average latency, mock mode | 0.08 ms per case |
 
 ## How it is built
 
@@ -107,8 +106,3 @@ No setup is needed. Open the live link and try these 3 steps, in under a minute.
 - `eval/cases.json`: 58 test cases, 20 gap, 20 tool, 10 abstention, 8 Ask agent
 - `eval/run_eval.js`: the test runner, mock mode by default, live mode with `--live` for 3 cases
 - `eval/results.md`: the last mock run results
-- `docs/AGENT_PLAN.md`: the build plan, step by step
-- `docs/HUNTER_README.md`: Hunter deploy steps
-- `docs/EXPLAIN_README.md`: explainer deploy steps and curl tests
-- `docs/ASK_README.md`: Ask agent deploy steps and curl tests
-- `docs/EVAL_README.md`: how the eval works, results, and failure gallery
