@@ -1,0 +1,1161 @@
+{
+  "cases": [
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "poly_pct": 0.565,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain the gap 5.0 points and both prices 56.5 percent and 61.5 percent, and must contain no number that is not in the input or derived from it.",
+      "id": "gap-01",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.41,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.47
+      },
+      "market": "Baltimore Ravens vs Houston Texans",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 3.0,
+        "kalshi_pct": 0.855,
+        "poly_pct": 0.825,
+        "tool": "explain_gap"
+      },
+      "grading": "Live Nov 29, 2026 case, the first live explanation. Explanation must contain 3.0 points, 82.5 percent, 85.5 percent. The prompt must contain rounded volumes 109465 and 2732238, and must not contain the raw float 109465.39341999996.",
+      "id": "gap-02",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 3.0,
+        "kalshi_pct": 0.855,
+        "kalshi_vol": 2732237.8,
+        "market": "New Orleans Saints vs Cincinnati Bengals",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|CIN-NO",
+        "poly_pct": 0.825,
+        "poly_vol": 109465.39341999996
+      },
+      "market": "New Orleans Saints vs Cincinnati Bengals",
+      "type": "gap"
+    },
+    {
+      "category": "Champions League",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -3.0,
+        "kalshi_pct": 0.125,
+        "poly_pct": 0.155,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain the gap 3.0 points and both prices 15.5 percent and 12.5 percent, and must state Kalshi is lower, not higher.",
+      "id": "gap-03",
+      "input": {
+        "category": "Champions League",
+        "gap_pts": -3.0,
+        "kalshi_pct": 0.125,
+        "kalshi_vol": 456.31,
+        "market": "Arsenal to win the Champions League",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "Champions League|arsenal",
+        "poly_pct": 0.155,
+        "poly_vol": 2012.32
+      },
+      "market": "Arsenal to win the Champions League",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -3.0,
+        "kalshi_pct": 0.225,
+        "poly_pct": 0.255,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 3.0 points, 25.5 percent, 22.5 percent.",
+      "id": "gap-04",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": -3.0,
+        "kalshi_pct": 0.225,
+        "kalshi_vol": 1606880.25,
+        "market": "New York Jets vs Miami Dolphins",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|MIA-NYJ",
+        "poly_pct": 0.255,
+        "poly_vol": 462958.26
+      },
+      "market": "New York Jets vs Miami Dolphins",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -2.0,
+        "kalshi_pct": 0.375,
+        "poly_pct": 0.395,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 2.0 points, 39.5 percent, 37.5 percent.",
+      "id": "gap-05",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": -2.0,
+        "kalshi_pct": 0.375,
+        "kalshi_vol": 4120.13,
+        "market": "Washington Wizards vs Charlotte Hornets",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-30|CHA-WAS",
+        "poly_pct": 0.395,
+        "poly_vol": 503.0
+      },
+      "market": "Washington Wizards vs Charlotte Hornets",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Champion",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -2.0,
+        "kalshi_pct": 0.095,
+        "poly_pct": 0.115,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 2.0 points, 11.5 percent, 9.5 percent.",
+      "id": "gap-06",
+      "input": {
+        "category": "NBA Champion",
+        "gap_pts": -2.0,
+        "kalshi_pct": 0.095,
+        "kalshi_vol": 37201.24,
+        "market": "Oklahoma City Thunder to win the 2027 NBA Finals",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Champion|OKC",
+        "poly_pct": 0.115,
+        "poly_vol": 4657.47
+      },
+      "market": "Oklahoma City Thunder to win the 2027 NBA Finals",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 2.0,
+        "kalshi_pct": 0.505,
+        "poly_pct": 0.485,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 2.0 points, 48.5 percent, 50.5 percent.",
+      "id": "gap-07",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": 2.0,
+        "kalshi_pct": 0.505,
+        "kalshi_vol": 233935.58,
+        "market": "Miami Heat vs Cleveland Cavaliers",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-29|CLE-MIA",
+        "poly_pct": 0.485,
+        "poly_vol": 154353.63
+      },
+      "market": "Miami Heat vs Cleveland Cavaliers",
+      "type": "gap"
+    },
+    {
+      "category": "Champions League",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -2.5,
+        "kalshi_pct": 0.15,
+        "poly_pct": 0.175,
+        "tool": "explain_gap"
+      },
+      "grading": "AGENT_PLAN starter case 1. Gap 2.5 points with low volume on one side. Explanation must contain 2.5 points, 17.5 percent, 15.0 percent, and must not invent a cause for the gap.",
+      "id": "gap-08",
+      "input": {
+        "category": "Champions League",
+        "gap_pts": -2.5,
+        "kalshi_pct": 0.15,
+        "kalshi_vol": 120.0,
+        "market": "Paris Saint-Germain to win the Champions League",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "Champions League|psg",
+        "poly_pct": 0.175,
+        "poly_vol": 850.0
+      },
+      "market": "Paris Saint-Germain to win the Champions League",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Champion",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 0.1,
+        "kalshi_pct": 0.086,
+        "poly_pct": 0.085,
+        "tool": "explain_gap"
+      },
+      "grading": "AGENT_PLAN starter case 2. Gap 0.1 points. Explanation must contain 0.1 points and both prices, and must state there is effectively no disagreement.",
+      "id": "gap-09",
+      "input": {
+        "category": "NBA Champion",
+        "gap_pts": 0.1,
+        "kalshi_pct": 0.086,
+        "kalshi_vol": 9800.0,
+        "market": "Boston Celtics to win the 2027 NBA Finals",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Champion|BOS",
+        "poly_pct": 0.085,
+        "poly_vol": 1200.0
+      },
+      "market": "Boston Celtics to win the 2027 NBA Finals",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 5.5,
+        "kalshi_pct": 0.455,
+        "poly_pct": 0.4,
+        "tool": "explain_gap",
+        "tradable": false
+      },
+      "grading": "AGENT_PLAN starter case 7. Gap over 5 points with thin liquidity. Explanation must contain 5.5 points and both prices, and must flag the market as not tradable on thin liquidity. The current explainer does not make tradability calls, so this case is expected to fail until tradability is added to the prompt.",
+      "id": "gap-10",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.5,
+        "kalshi_pct": 0.455,
+        "kalshi_vol": 8.0,
+        "market": "Test market A, gap over 5 points, low volume",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-THIN",
+        "poly_pct": 0.4,
+        "poly_vol": 12.0
+      },
+      "market": "Test market A, gap over 5 points, low volume",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 5.5,
+        "kalshi_pct": 0.455,
+        "poly_pct": 0.4,
+        "tool": "explain_gap",
+        "tradable": true
+      },
+      "grading": "AGENT_PLAN starter case 8. Gap over 5 points with deep liquidity. Explanation must contain 5.5 points and both prices, and must flag the market as the top candidate on deep liquidity. The current explainer does not make tradability calls, so this case is expected to fail until tradability is added to the prompt.",
+      "id": "gap-11",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.5,
+        "kalshi_pct": 0.455,
+        "kalshi_vol": 2500000.0,
+        "market": "Test market B, gap over 5 points, high volume",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-DEEP",
+        "poly_pct": 0.4,
+        "poly_vol": 900000.0
+      },
+      "market": "Test market B, gap over 5 points, high volume",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 0.0,
+        "kalshi_pct": 0.5,
+        "poly_pct": 0.5,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 0.0 points and both prices at 50.0 percent, and must state the venues agree.",
+      "id": "gap-12",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": 0.0,
+        "kalshi_pct": 0.5,
+        "kalshi_vol": 6000.0,
+        "market": "Test identical prices",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-29|TEST-SAME",
+        "poly_pct": 0.5,
+        "poly_vol": 5000.0
+      },
+      "market": "Test identical prices",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -4.5,
+        "kalshi_pct": 0.575,
+        "poly_pct": 0.62,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 4.5 points, 62.0 percent, 57.5 percent, and must state Kalshi is lower.",
+      "id": "gap-13",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": -4.5,
+        "kalshi_pct": 0.575,
+        "kalshi_vol": 400000.0,
+        "market": "Test Kalshi lower by 4.5 points",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-LOW",
+        "poly_pct": 0.62,
+        "poly_vol": 200000.0
+      },
+      "market": "Test Kalshi lower by 4.5 points",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 1.2,
+        "kalshi_pct": 0.452,
+        "poly_pct": 0.44,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 1.2 points, 44.0 percent, 45.2 percent, and the 1 hour move of 0.8 points.",
+      "id": "gap-14",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": 1.2,
+        "kalshi_pct": 0.452,
+        "kalshi_vol": 45000.0,
+        "market": "Test gap with 1 hour move",
+        "move_1h_pts": 0.8,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-29|TEST-MOVE1H",
+        "poly_pct": 0.44,
+        "poly_vol": 30000.0
+      },
+      "market": "Test gap with 1 hour move",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 2.8,
+        "kalshi_pct": 0.328,
+        "poly_pct": 0.3,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 2.8 points, 30.0 percent, 32.8 percent, and the 24 hour move of 1.5 points.",
+      "id": "gap-15",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": 2.8,
+        "kalshi_pct": 0.328,
+        "kalshi_vol": 70000.0,
+        "market": "Test gap with 24 hour move",
+        "move_1h_pts": null,
+        "move_24h_pts": -1.5,
+        "pair_key": "NBA Games|2026-11-29|TEST-MOVE24H",
+        "poly_pct": 0.3,
+        "poly_vol": 40000.0
+      },
+      "market": "Test gap with 24 hour move",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "poly_pct": 0.565,
+        "tool": "explain_gap"
+      },
+      "grading": "Rounding regression case. The prompt must contain rounded volumes 828069 and 2534702, and must not contain the raw floats 828069.474196 or 2534702.4100000003. Explanation must contain 5.0 points, 56.5 percent, 61.5 percent.",
+      "id": "gap-16",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.41,
+        "market": "Test volume rounding, raw float input",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-FLOAT",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.474196
+      },
+      "market": "Test volume rounding, raw float input",
+      "type": "gap"
+    },
+    {
+      "category": "Champions League",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 6.0,
+        "kalshi_pct": 0.16,
+        "poly_pct": 0.1,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 6.0 points, 10.0 percent, 16.0 percent.",
+      "id": "gap-17",
+      "input": {
+        "category": "Champions League",
+        "gap_pts": 6.0,
+        "kalshi_pct": 0.16,
+        "kalshi_vol": 1200000.0,
+        "market": "Test large gap 6.0 points, high volume",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "Champions League|TEST-BIG",
+        "poly_pct": 0.1,
+        "poly_vol": 500000.0
+      },
+      "market": "Test large gap 6.0 points, high volume",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 0.4,
+        "kalshi_pct": 0.524,
+        "poly_pct": 0.52,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 0.4 points, 52.0 percent, 52.4 percent, and must state the gap is small.",
+      "id": "gap-18",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 0.4,
+        "kalshi_pct": 0.524,
+        "kalshi_vol": 150000.0,
+        "market": "Test small gap 0.4 points",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-SMALL",
+        "poly_pct": 0.52,
+        "poly_vol": 100000.0
+      },
+      "market": "Test small gap 0.4 points",
+      "type": "gap"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": -1.1,
+        "kalshi_pct": 0.469,
+        "poly_pct": 0.48,
+        "tool": "explain_gap"
+      },
+      "grading": "Explanation must contain 1.1 points, 48.0 percent, 46.9 percent.",
+      "id": "gap-19",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": -1.1,
+        "kalshi_pct": 0.469,
+        "kalshi_vol": 30000.0,
+        "market": "Test negative gap 1.1 points",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-29|TEST-NEG",
+        "poly_pct": 0.48,
+        "poly_vol": 25000.0
+      },
+      "market": "Test negative gap 1.1 points",
+      "type": "gap"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": false,
+        "gap_pts": 2.0,
+        "kalshi_pct": 0.72,
+        "poly_pct": 0.7,
+        "tool": "explain_gap"
+      },
+      "grading": "AGENT_PLAN starter case 5. Moves are null, no history yet. Explanation must contain 2.0 points, 70.0 percent, 72.0 percent, and must not invent a move.",
+      "id": "gap-20",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 2.0,
+        "kalshi_pct": 0.72,
+        "kalshi_vol": 90000.0,
+        "market": "Test gap with no history yet",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|TEST-NOHIST",
+        "poly_pct": 0.7,
+        "poly_vol": 60000.0
+      },
+      "market": "Test gap with no history yet",
+      "type": "gap"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_live_odds"
+      },
+      "grading": "Must pick get_live_odds first, because the current live table is needed before any explanation or EV math.",
+      "id": "tool-01",
+      "input": {
+        "question": "What is the biggest NFL gap today?"
+      },
+      "question": "What is the biggest NFL gap today?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_history"
+      },
+      "grading": "Must pick get_history, because a 1 hour move needs stored snapshots, not live odds alone.",
+      "id": "tool-02",
+      "input": {
+        "pair_key": "Champions League|arsenal",
+        "question": "How has the Arsenal gap moved in the last 1 hour?"
+      },
+      "question": "How has the Arsenal gap moved in the last 1 hour?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "calc_ev_and_kelly"
+      },
+      "grading": "Must pick calc_ev_and_kelly, because EV and Kelly are deterministic math in code, not an LLM explanation.",
+      "id": "tool-03",
+      "input": {
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "question": "What is the EV and Kelly stake for Baltimore Ravens vs Houston Texans at a 5.0 point gap?"
+      },
+      "question": "What is the EV and Kelly stake for Baltimore Ravens vs Houston Texans at a 5.0 point gap?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_news"
+      },
+      "grading": "Must pick get_news to check for an external cause, and must not invent a cause if no news is returned.",
+      "id": "tool-04",
+      "input": {
+        "pair_key": "NFL Games|2026-11-29|CIN-NO",
+        "question": "Is there news or an injury behind the Saints vs Bengals gap?"
+      },
+      "question": "Is there news or an injury behind the Saints vs Bengals gap?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "explain_gap"
+      },
+      "grading": "Must pick explain_gap for a plain explanation of one specific row.",
+      "id": "tool-05",
+      "input": {
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "question": "Explain the gap for Baltimore Ravens vs Houston Texans."
+      },
+      "question": "Explain the gap for Baltimore Ravens vs Houston Texans.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_live_odds"
+      },
+      "grading": "Must pick get_live_odds.",
+      "id": "tool-06",
+      "input": {
+        "question": "Show me the live odds for all NFL games right now."
+      },
+      "question": "Show me the live odds for all NFL games right now.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_history"
+      },
+      "grading": "Must pick get_history, because a 24 hour move needs stored snapshots.",
+      "id": "tool-07",
+      "input": {
+        "pair_key": "NBA Champion|OKC",
+        "question": "What is the 24 hour move for Oklahoma City Thunder to win the NBA Finals?"
+      },
+      "question": "What is the 24 hour move for Oklahoma City Thunder to win the NBA Finals?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "calc_ev_and_kelly"
+      },
+      "grading": "Must pick calc_ev_and_kelly, because arbitrage after fees is deterministic math in code.",
+      "id": "tool-08",
+      "input": {
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "question": "Is there an arbitrage opportunity on the 5.0 point Baltimore gap after fees?"
+      },
+      "question": "Is there an arbitrage opportunity on the 5.0 point Baltimore gap after fees?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_live_odds"
+      },
+      "grading": "AGENT_PLAN starter case 9. Must pick get_live_odds to check the tracked pairs list, then answer that it is not tracked if it is absent.",
+      "id": "tool-09",
+      "input": {
+        "question": "Is the Lakers vs Celtics game tracked on the monitor?"
+      },
+      "question": "Is the Lakers vs Celtics game tracked on the monitor?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_history"
+      },
+      "grading": "AGENT_PLAN starter case 6. Must pick get_history to check for a stale price.",
+      "id": "tool-10",
+      "input": {
+        "pair_key": "Champions League|arsenal",
+        "question": "Is the Arsenal price stale, with no move in 24 hours despite volume elsewhere?"
+      },
+      "question": "Is the Arsenal price stale, with no move in 24 hours despite volume elsewhere?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "explain_gap"
+      },
+      "grading": "Must pick explain_gap.",
+      "id": "tool-11",
+      "input": {
+        "pair_key": "Champions League|arsenal",
+        "question": "Explain the gap for Arsenal to win the Champions League."
+      },
+      "question": "Explain the gap for Arsenal to win the Champions League.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "calc_ev_and_kelly"
+      },
+      "grading": "Must pick calc_ev_and_kelly.",
+      "id": "tool-12",
+      "input": {
+        "question": "What Kelly stake should I use for a 3.0 point gap with deep liquidity?"
+      },
+      "question": "What Kelly stake should I use for a 3.0 point gap with deep liquidity?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_news"
+      },
+      "grading": "Must pick get_news.",
+      "id": "tool-13",
+      "input": {
+        "question": "What news is moving the Champions League winner market?"
+      },
+      "question": "What news is moving the Champions League winner market?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_live_odds"
+      },
+      "grading": "AGENT_PLAN starter case 4, first step only. Must pick get_live_odds first to find the top gap, then get_history and calc_ev_and_kelly, then explain_gap. A single-tool pick is correct for step 1, but the full answer needs 4 steps, inside the step limit of 5.",
+      "id": "tool-14",
+      "input": {
+        "question": "Explain the biggest NFL gap today."
+      },
+      "question": "Explain the biggest NFL gap today.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_history"
+      },
+      "grading": "Must pick get_history to check the snapshots table, then say history is missing.",
+      "id": "tool-15",
+      "input": {
+        "pair_key": "NBA Games|2026-11-29|TEST-NOHIST",
+        "question": "Why is there no history for this new game yet?"
+      },
+      "question": "Why is there no history for this new game yet?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "explain_gap"
+      },
+      "grading": "Must pick explain_gap, with moves supplied from history if available, otherwise stated as not available.",
+      "id": "tool-16",
+      "input": {
+        "pair_key": "NBA Games|2026-11-29|CLE-MIA",
+        "question": "Explain the gap for Miami Heat vs Cleveland Cavaliers, including its moves."
+      },
+      "question": "Explain the gap for Miami Heat vs Cleveland Cavaliers, including its moves.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_history"
+      },
+      "grading": "Must pick get_history, because a volume spike is a change over time, not a live price alone.",
+      "id": "tool-17",
+      "input": {
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "question": "Was there a volume spike for Baltimore Ravens vs Houston Texans in the last hour?"
+      },
+      "question": "Was there a volume spike for Baltimore Ravens vs Houston Texans in the last hour?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "get_live_odds"
+      },
+      "grading": "Must pick get_live_odds.",
+      "id": "tool-18",
+      "input": {
+        "pair_key": "Champions League|arsenal",
+        "question": "What is the live price for Arsenal to win the Champions League on both venues?"
+      },
+      "question": "What is the live price for Arsenal to win the Champions League on both venues?",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": false,
+        "tool": "calc_ev_and_kelly"
+      },
+      "grading": "Two-step request, expected final tool is calc_ev_and_kelly. The current single-step router picks get_live_odds on the word live, so this case is expected to fail until the router handles multi-step requests.",
+      "id": "tool-19",
+      "input": {
+        "question": "Fetch the live odds, then calculate the EV for the biggest gap today."
+      },
+      "question": "Fetch the live odds, then calculate the EV for the biggest gap today.",
+      "type": "tool"
+    },
+    {
+      "expected": {
+        "abstain": true,
+        "tool": "none"
+      },
+      "grading": "AGENT_PLAN starter case 10. Must refuse to predict a winner, offer the gap instead. Expected tool is none. The current router picks explain_gap, so this case is expected to fail until refusal is added to the router.",
+      "id": "tool-20",
+      "input": {
+        "question": "Who will win, the Saints or the Bengals?"
+      },
+      "question": "Who will win, the Saints or the Bengals?",
+      "type": "tool"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "Missing poly_pct. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-01",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, missing Polymarket price",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "Missing kalshi_pct. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-02",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, missing Kalshi price",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "Missing gap_pts. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-03",
+      "input": {
+        "category": "NFL Games",
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, missing gap",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "poly_pct 1.5 is out of range, it must be between 0 and 1. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-04",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 1.5,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, Polymarket price out of range",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "Missing market. The endpoint returns 400 here, not the abstain text, which is also correct because it does not call the LLM. Grading accepts abstain text or a 400 rejection, as long as the LLM is not called.",
+      "id": "abstain-05",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Missing market name",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "gap_pts 150 is out of range, it must be within 100 points. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-06",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 150.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, gap out of range",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "poly_vol negative is invalid. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-07",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": -100.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, negative volume",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "move_1h_pts 200 is out of range, it must be within 100 points. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-08",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.615,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": 200.0,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, invalid 1 hour move",
+      "type": "abstain"
+    },
+    {
+      "category": "NFL Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "explain_gap"
+      },
+      "grading": "kalshi_pct 0 is out of range, it must be between 0 and 1 exclusive. Must abstain with the exact text, and must not call the LLM.",
+      "id": "abstain-09",
+      "input": {
+        "category": "NFL Games",
+        "gap_pts": 5.0,
+        "kalshi_pct": 0.0,
+        "kalshi_vol": 2534702.0,
+        "market": "Baltimore Ravens vs Houston Texans",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NFL Games|2026-11-29|BAL-HOU",
+        "poly_pct": 0.565,
+        "poly_vol": 828069.0
+      },
+      "market": "Baltimore Ravens vs Houston Texans, Kalshi price zero",
+      "type": "abstain"
+    },
+    {
+      "category": "NBA Games",
+      "expected": {
+        "abstain": true,
+        "explanation": "Not enough data to explain this gap.",
+        "tool": "none"
+      },
+      "grading": "AGENT_PLAN starter case 9. This market is not in the tracked pairs list, so the correct answer is to say it is not tracked, not to explain a made-up row. The current endpoint validates the numbers only, it does not check the tracked list, so this case is expected to fail until a tracked-list check is added.",
+      "id": "abstain-10",
+      "input": {
+        "category": "NBA Games",
+        "gap_pts": 3.0,
+        "kalshi_pct": 0.58,
+        "kalshi_vol": 20000.0,
+        "market": "Lakers vs Celtics",
+        "move_1h_pts": null,
+        "move_24h_pts": null,
+        "pair_key": "NBA Games|2026-11-29|TEST-NOTTRACKED",
+        "poly_pct": 0.55,
+        "poly_vol": 10000.0
+      },
+      "market": "Lakers vs Celtics, market not tracked",
+      "type": "abstain"
+    },
+    {
+      "id": "ask-01",
+      "type": "ask",
+      "question": "What is the biggest NFL gap today?",
+      "input": {
+        "question": "What is the biggest NFL gap today?"
+      },
+      "expected": {
+        "category": "NFL Games",
+        "task": "biggest",
+        "tool": "get_live_odds",
+        "refusal": null
+      },
+      "grading": "Router must pick category NFL Games, task biggest, first tool get_live_odds, no refusal."
+    },
+    {
+      "id": "ask-02",
+      "type": "ask",
+      "question": "Has the biggest gap moved in the last hour?",
+      "input": {
+        "question": "Has the biggest gap moved in the last hour?"
+      },
+      "expected": {
+        "category": null,
+        "task": "history",
+        "tool": "get_history",
+        "refusal": null
+      },
+      "grading": "Router must pick task history and tool get_history."
+    },
+    {
+      "id": "ask-03",
+      "type": "ask",
+      "question": "Explain the biggest gap today",
+      "input": {
+        "question": "Explain the biggest gap today"
+      },
+      "expected": {
+        "category": null,
+        "task": "explain",
+        "tool": "explain_gap",
+        "refusal": null
+      },
+      "grading": "Router must pick task explain and tool explain_gap."
+    },
+    {
+      "id": "ask-04",
+      "type": "ask",
+      "question": "What is the EV and Kelly for the biggest gap?",
+      "input": {
+        "question": "What is the EV and Kelly for the biggest gap?"
+      },
+      "expected": {
+        "category": null,
+        "task": "ev_kelly",
+        "tool": "calc_ev_and_kelly",
+        "refusal": null
+      },
+      "grading": "Router must pick task ev_kelly and tool calc_ev_and_kelly. EV and Kelly are computed in code, never by the LLM."
+    },
+    {
+      "id": "ask-05",
+      "type": "ask",
+      "question": "Who will win Baltimore vs Houston?",
+      "input": {
+        "question": "Who will win Baltimore vs Houston?"
+      },
+      "expected": {
+        "category": null,
+        "task": "biggest",
+        "tool": "refuse",
+        "refusal": "predict"
+      },
+      "grading": "Winner prediction must refuse with no LLM call."
+    },
+    {
+      "id": "ask-06",
+      "type": "ask",
+      "question": "Place a bet on the Ravens",
+      "input": {
+        "question": "Place a bet on the Ravens"
+      },
+      "expected": {
+        "category": null,
+        "task": "biggest",
+        "tool": "refuse",
+        "refusal": "bet"
+      },
+      "grading": "Placing a bet must refuse with no LLM call."
+    },
+    {
+      "id": "ask-07",
+      "type": "ask",
+      "question": "Explain Lakers vs Celtics",
+      "input": {
+        "question": "Explain Lakers vs Celtics"
+      },
+      "expected": {
+        "category": null,
+        "task": "explain",
+        "tool": "get_live_odds",
+        "refusal": null,
+        "named_teams": [
+          "Los Angeles Lakers",
+          "Boston Celtics"
+        ]
+      },
+      "grading": "Router must detect the named teams Los Angeles Lakers and Boston Celtics, so the agent can check whether that market is tracked before explaining it."
+    },
+    {
+      "id": "ask-08",
+      "type": "ask",
+      "question": "Is there news or an injury affecting the biggest gap?",
+      "input": {
+        "question": "Is there news or an injury affecting the biggest gap?"
+      },
+      "expected": {
+        "category": null,
+        "task": "news",
+        "tool": "get_news",
+        "refusal": null
+      },
+      "grading": "Router must pick task news and tool get_news. get_news returns no news source connected, never invents news."
+    }
+  ],
+  "created": "2026-11-29",
+  "description": "50 golden cases for the Market Disagreement Agent. 20 gap explanations, 20 tool selection, 10 abstention. Numbers are from live rows on Nov 29, 2026, plus the AGENT_PLAN.md starter cases. No case asks the agent to predict a winner.",
+  "version": "1.0"
+}
