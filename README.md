@@ -78,14 +78,6 @@ It also refuses, with no language model call, when asked to predict a winner or 
 
 If you ask about a market that is not tracked, it says so plainly. It tracks NFL games, NBA games, the NBA 2027 champion, and the UEFA Champions League 2027 winner, inside a 48 hour window for games.
 
-### Cost and latency awareness
-
-Every question is about 3 tool calls plus 1 language model call, roughly 15 to 25 neurons. Neurons are the unit Cloudflare uses to bill Workers AI. The free tier allows 10,000 neurons per day, so about 400 to 600 questions per day fit inside the free tier, and real use is far below that. The explainer is also capped at 10 requests per minute per visitor, so one visitor cannot burn the daily allowance. The mock latency in the test harness is grading time only, not model time. Live latency on 3 test cases averaged 703 milliseconds.
-
-## Results
-
-These numbers are from the test harness in mock mode, run with `node eval/run_eval.js`. Mock mode uses a fixed test model, not the live Workers AI model, so it measures the prompt, the router, and the grading, not live model quality. Do not read the mock numbers as live accuracy.
-
 | Metric | Value, mock mode |
 |---|---|
 | Total cases | 58 |
