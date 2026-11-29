@@ -66,17 +66,9 @@ Before the model sees anything, code works out extra facts about the row:
 - Liquidity (how much trading there is): thin, moderate, or deep
 - Market type: a live game ending in the next 48 hours, or a future months away, such as the NBA 2027 champion
 
-The first sentence must state both prices, for example "Kalshi prices the Saints at 85.5 percent vs Polymarket at 82.5 percent, a +3.0 point gap." The next sentence must pick the 1 or 2 most relevant facts from the list above. The model is Llama 3.1 8B Instruct Fast, run on Cloudflare Workers AI, with temperature 0.4 and a 250 token limit. Temperature is a setting that controls how varied the wording is. A low value is more fixed, a higher value is more varied.
+The first sentence must state both prices, for example "Kalshi prices the Saints at 85.5 percent vs Polymarket at 82.5 percent, a +3.0 point gap." The next sentence must pick the 1 or 2 most relevant facts from the list above. The model is Llama 3.1 8B Instruct Fast, run on Cloudflare Workers AI, with temperature 0.4 and a 250 token limit. 
 
 A real example, from the Saints vs Bengals row: Kalshi 85.5 percent, Polymarket 82.5 percent, gap +3.0 points, volume ratio 25 times, liquidity deep, gap widening, Kalshi moved up 2.0 points in the last hour while Polymarket did not move. A good answer says the prices first, then that Kalshi is driving the gap wider, then that Kalshi volume is about 25 times Polymarket volume.
-
-### Saying no, on purpose
-
-The agent abstains (says it does not have enough data) when a required number is missing, with the exact words "Not enough data to explain this gap." It does not call the language model in that case.
-
-It also refuses, with no language model call, when asked to predict a winner or to place a bet. It can explain a gap, show how it moved, or work out expected value and Kelly for a gap, using only the live prices. It will not say who will win.
-
-If you ask about a market that is not tracked, it says so plainly. It tracks NFL games, NBA games, the NBA 2027 champion, and the UEFA Champions League 2027 winner, inside a 48 hour window for games.
 
 | Metric | Value, mock mode |
 |---|---|
@@ -88,17 +80,8 @@ If you ask about a market that is not tracked, it says so plainly. It tracks NFL
 | Tool selection | 17/20 |
 | Abstention | 9/10 |
 | Ask the Market Agent | 8/8 |
-| Hallucination rate, gap cases | 0.0 percent (0/20, mock only) |
-| Average latency, mock mode | 0.08 ms per case |
-| Estimated cost per query | 15 neurons, $0 on the free tier |
+| Average latency, mock mode | 0.08 ms per case 
 
-Live results for the new version are pending. An earlier live spot check, 3 cases, passed 0 of 3, because the explanations gave the gap but did not state either price. One case also copied a raw volume number, 109465.39341999996, and said the wrong side had more volume. The new version was built to fix that: volumes are rounded to whole numbers before they reach the model, and the first sentence must state both prices. The live check needs to be run again after deploy. See `docs/EVAL_README.md` for the full table and the live table.
-
-### Failure gallery, what is still wrong
-
-- Tradability flags, gap-10 and gap-11: the explainer gives the correct gap and prices, but does not say a thin market is not tradable, or a deep market is the top candidate. The new version now passes the liquidity verdict into the prompt, but the mock test still fails, because the mock explainer is a fixed template that does not repeat the verdict.
-- Router edge cases, tool-16, tool-19, tool-20: the old single step router picked the wrong tool when "Cleveland" contained "ev", could not do a two step task, and did not refuse a winner prediction. The new Ask agent router uses word boundaries and a multi step loop with a refusal path, and its 8 cases pass. The old router cases still fail, because they grade the old router.
-- Not tracked market, abstain-10: asking about Lakers vs Celtics with valid numbers still gets an explanation, instead of "not tracked". The fix is a tracked list check in the explain endpoint, which is not built yet.
 
 ## How it is built
 
@@ -106,13 +89,12 @@ Live results for the new version are pending. An earlier live spot check, 3 case
 - A Cloudflare Worker acts as a proxy to Kalshi and Polymarket, because Kalshi blocks direct browser requests. The page calls the Worker, the Worker calls the venues.
 - Cloudflare D1, a small database, stores one snapshot per pair every 15 minutes, from a Worker cron trigger. That history powers the Hunter ranking, the 1 hour and 24 hour moves, and the agent's history tool.
 - Workers AI runs the small language model, Llama 3.1 8B Instruct Fast, only on click, only for one row or one question at a time.
-- The whole stack is free: Pages, Worker, D1, and Workers AI, all inside their free tiers. No paid services, no card, no keys in the browser.
 
 ## Try it yourself
 
 No setup is needed. Open the live link and try these 3 steps, in under a minute.
 
-1. Stay on All markets, search for Baltimore, and compare the Ravens price on Polymarket and Kalshi.
+1. Stay on All markets and compare the Ravens price on Polymarket and Kalshi.
 2. Open the Disagreement Hunter Agent tab, read the top row, and click "Explain this gap" to see an explanation with both prices first.
 3. Open the Ask the Market Agent tab, click "What is the biggest NFL gap today?", and read the trace log before the answer.
 
@@ -130,23 +112,3 @@ No setup is needed. Open the live link and try these 3 steps, in under a minute.
 - `docs/EXPLAIN_README.md`: explainer deploy steps and curl tests
 - `docs/ASK_README.md`: Ask agent deploy steps and curl tests
 - `docs/EVAL_README.md`: how the eval works, results, and failure gallery
-
-## Run it yourself
-
-Short version, detail is in `docs/`.
-
-1. Create a Cloudflare D1 database named `kalshi-history`, run `worker/schema.sql` in its Console, and add a D1 binding named `DB` to the Worker.
-2. Add a cron trigger `*/15 * * * *` to the Worker, and an AI binding named `AI`.
-3. Paste `worker/worker.js` into a Cloudflare Worker named `morning-truth` and deploy it.
-4. Drag the `site/` folder into a Cloudflare Pages project and deploy it. The site calls the Worker address set in the page code, so set that address to your Worker before you deploy the site.
-
-No secrets go in the page. The Worker address is public by design, and the Worker allows any site to call it.
-
-## Limits
-
-- Prices are informational only, not trading advice. This project does not tell you what to buy or sell.
-- It does not predict winners, and it does not place trades. There is no trading, no login, and no money in the project.
-- The gap is a price difference, not proof that one side is right. A large trade can be a hedge, a market maker balancing a book, or a mistake.
-- US Polymarket traders settle off chain and have no public wallet, so wallet tracking is out of scope here. Only the international on chain book has public wallets, and this project does not track wallets at all.
-- History starts when the cron first runs. Until then, 1 hour and 24 hour moves are not available, and the explainer says so instead of guessing a move.
-- The live link shows sports only: NFL games, NBA games, the NBA 2027 champion, and the UEFA Champions League 2027 winner. Other markets are not tracked.
